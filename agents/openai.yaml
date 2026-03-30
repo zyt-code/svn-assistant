@@ -1,0 +1,6 @@
+interface:
+  display_name: "SVN Assistant"
+  short_description: "Auto-load for SVN and Subversion tasks"
+  default_prompt: "Use $svn-assistant whenever a task mentions SVN, Subversion, a working copy, trunk, branches, tags, conflicts, or guarded commits."
+policy:
+  allow_implicit_invocation: true
